@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# runtime artifacts (never commit a user's stats)
+*.csv
+report.html
+/tmp/
+
+# editor
+*.swp
+*~
+.idea/
+.vscode/
+
+# Claude Code local settings
+.claude/
